@@ -1,0 +1,1 @@
+CubaShoes Client es la interfaz web de CubaShoes, una tienda de calzado con catálogo dinámico, filtros por categoría y marca, carrito de compras, gestión de pedidos y panel administrativo. Está desarrollada con React 19, TypeScript y Vite, con autenticación mediante Clerk y validación de datos con Zod.
